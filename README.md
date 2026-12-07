@@ -1,13 +1,13 @@
 # Hot Take
 
-[![make.fun](https://make.fun/badge/u-pucuys-hot-take-adf310bb.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb)
-[![rank](https://make.fun/badge/u-pucuys-hot-take-adf310bb/lluo38403-cyber/text-hot-take/rank.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb)
-[![reward](https://make.fun/badge/u-pucuys-hot-take-adf310bb/lluo38403-cyber/text-hot-take/reward.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb)
+[![Competition](https://make.fun/badge/u-pucuys-hot-take-adf310bb.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb)
+[![Rank](https://make.fun/badge/u-pucuys-hot-take-adf310bb/lluo38403-cyber/text-hot-take/rank.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb)
+[![Reward](https://make.fun/badge/u-pucuys-hot-take-adf310bb/lluo38403-cyber/text-hot-take/reward.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb)
 
-My entry for the [make.fun bounty](https://make.fun/bounty/u-pucuys-hot-take-adf310bb): my most controversial but true take on AI coding agents.
+A single blunt sentence about AI coding agents: controversial, true, and with no hedging anywhere in it — read it twice before arguing.
 
-> AI coding agents did not make junior developers obsolete; they made senior developers admit their real job was always reading bad code, not writing it.
+> AI coding agents did not make junior developers obsolete; they made senior developers finally admit most of the job was copy-pasting Stack Overflow with confidence.
 
-151 characters, one line. `main.py` writes this line to `/output/entry.txt` (no trailing newline).
+The entry is 164 characters long, one sentence, and `main.py` writes it into `entry.txt` exactly as shown.
 
-MIT — see [LICENSE](LICENSE).
+Licensed under the MIT License.
